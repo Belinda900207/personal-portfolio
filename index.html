@@ -1,109 +1,299 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Belinda Kasumi | Personal Portfolio</title>
+
+  <title>陳宣蓉｜個人履歷與作品集</title>
+  <meta name="description" content="陳宣蓉的個人履歷與作品集網站，整理網頁開發作品、使用技術、證照與相關經歷。">
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
   <header class="site-header">
-    <a href="#hero" class="site-title">Belinda Kasumi</a>
+    <a href="#hero" class="site-title">陳宣蓉</a>
 
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#approach">Approach</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+    <nav class="site-nav" aria-label="主導覽">
+      <a href="#about">關於我</a>
+      <a href="#skills">技能</a>
+      <a href="#projects">作品</a>
+      <a href="#credentials">證照與經歷</a>
+      <a href="#contact">聯絡</a>
     </nav>
   </header>
 
   <main>
+    <!-- Hero 最後可再微調文案 -->
     <section class="hero" id="hero">
       <div class="hero-content">
-        <p class="eyebrow">Front-End Developer</p>
+        <p class="eyebrow">My Portfolio</p>
 
-        <h1>Building thoughtful web experiences with code, design, and curiosity.</h1>
-
+        <h1>
+          <span>個人履歷</span>
+          <span>作品集</span>
+        </h1>
         <p class="hero-text">
-          I create web projects that combine front-end development, user-centered thinking, and security awareness.
+          記錄前端開發作品、使用技術、證照與相關經歷。
         </p>
 
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-secondary">Contact</a>
+          <a href="#projects" class="btn btn-primary">查看作品</a>
+          <a href="#contact" class="btn btn-secondary">聯絡我</a>
         </div>
       </div>
 
-      <div class="hero-visual" aria-label="Abstract portfolio visual">
-        <span>Visual Area</span>
+      <div class="hero-portrait-area" aria-label="個人照片區塊">
+        <div class="hero-paper">
+          <img src="./images/belinda-portrait.png" alt="陳宣蓉的個人照片" class="hero-photo">
+        </div>
       </div>
     </section>
 
-    <section class="about section" id="about">
-      <div class="section-header">
-        <p class="section-label">About Me</p>
-        <h2>From language and teaching to front-end development.</h2>
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="about-clouds" aria-hidden="true">
+        <div class="about-cloud-group about-cloud-group--left-title">
+          <img class="about-cloud about-cloud--left-title-back" src="./images/clouds/cloud-04.webp" alt="">
+          <img class="about-cloud about-cloud--left-title-middle" src="./images/clouds/cloud-03.webp" alt="">
+          <img class="about-cloud about-cloud--left-title-front" src="./images/clouds/cloud-06.webp" alt="">
+        </div>
+
+        <div class="about-cloud-group about-cloud-group--top-left">
+          <img class="about-cloud about-cloud--top-left-main" src="./images/clouds/cloud-01.webp" alt="">
+          <img class="about-cloud about-cloud--top-left-secondary" src="./images/clouds/cloud-06.webp" alt="">
+        </div>
+
+        <div class="about-cloud-group about-cloud-group--top-right">
+          <div class="about-cloud-stack about-cloud-stack--top-right">
+            <img class="about-cloud about-cloud--top-right-backdrop" src="./images/clouds/cloud-01.webp" alt="">
+            <img class="about-cloud about-cloud--top-right-main" src="./images/clouds/cloud-03.webp" alt="">
+            <img class="about-cloud about-cloud--top-right-base" src="./images/clouds/cloud-04.webp" alt="">
+            <img class="about-cloud about-cloud--top-right-secondary" src="./images/clouds/cloud-02.webp" alt="">
+            <img class="about-cloud about-cloud--top-right-tertiary" src="./images/clouds/cloud-06.webp" alt="">
+          </div>
+        </div>
+
+        <div class="about-cloud-group about-cloud-group--middle-left">
+          <img class="about-cloud about-cloud--middle-left-main" src="./images/clouds/cloud-04.webp" alt="">
+        </div>
+
+        <div class="about-cloud-group about-cloud-group--middle-right">
+          <img class="about-cloud about-cloud--middle-right-main" src="./images/clouds/cloud-02.webp" alt="">
+        </div>
+
+        <div class="about-cloud-group about-cloud-group--bottom-left">
+          <img class="about-cloud about-cloud--bottom-left-main" src="./images/clouds/cloud-05.webp" alt="">
+        </div>
+
+        <div class="about-cloud-group about-cloud-group--bottom-right">
+          <img class="about-cloud about-cloud--bottom-right-main" src="./images/clouds/cloud-05.webp" alt="">
+        </div>
       </div>
 
-      <div class="about-content">
-        <p>
-          I started from language and teaching, then moved into computer science and front-end development.
-          My background helps me care not only about how a website works, but also how people understand and experience it.
-        </p>
+      <div class="about-container">
 
-        <a href="#" class="text-link">More about me</a>
+        <header class="about-header">
+          <p class="section-label">ABOUT</p>
+          <h2 class="about-title">關於我</h2>
+        </header>
+
+        <div class="about-collage">
+
+          <!-- 主介紹：最大張紙 -->
+          <article class="about-paper about-paper--profile">
+            <span class="about-paper-number">01</span>
+
+            <p class="about-paper-label">我是誰</p>
+
+            <p class="about-profile-text">
+              我是陳宣蓉，25 歲，於 2026 年畢業於國立臺中科技大學資訊工程系，
+              目前以 Frontend Engineer（前端工程師）作為主要求職方向，
+              希望投入網頁前端開發，持續累積實務經驗，
+              並逐步朝 Full Stack Engineer(全端工程師) 發展。
+            </p>
+
+            <p class="about-career-path">
+              Frontend Engineer
+              <span aria-hidden="true">→</span>
+              Full Stack Engineer
+            </p>
+          </article>
+
+          <!-- 跨領域背景 -->
+          <article class="about-paper about-paper--language">
+            <span class="about-paper-number">02</span>
+
+            <p class="about-paper-label">除了程式之外</p>
+
+            <p>
+              除了資訊工程背景外，我也具備日文教學、翻譯、
+              教材編寫與內容整理經驗，曾擔任線上日語家教約四年，也曾幫助平台書寫教學文案。
+            </p>
+
+            <p>
+              跨領域的學習經驗，也培養了我整理知識、
+              溝通表達與持續學習的能力。
+            </p>
+
+            <ul class="about-keywords" aria-label="語言與教學經歷">
+              <li>JLPT N1</li>
+              <li>日語教學約 4 年</li>
+              <li>翻譯</li>
+              <li>教材編寫</li>
+              <li>內容整理</li>
+            </ul>
+          </article>
+
+          <!-- 合作與學習 -->
+          <article class="about-paper about-paper--values">
+            <span class="about-paper-number">03</span>
+
+            <p class="about-paper-label">我重視</p>
+
+            <p>
+              曾經就讀國立高雄餐旅大學求學期間曾參與學生會及校際活動總召，
+              籌辦了校際活動，累積了團隊合作、跨部門溝通與活動規劃經驗。
+            </p>
+
+            <p>
+              我相信良好的協作能力與持續學習的態度，
+              是完成每一個專案的重要基礎。
+            </p>
+
+            <ul class="about-keywords" aria-label="重視的能力">
+              <li>團隊合作</li>
+              <li>溝通協作</li>
+              <li>活動規劃</li>
+              <li>持續學習</li>
+            </ul>
+          </article>
+
+          <!-- 裝飾紙條，之後用 CSS 做成手寫筆記 -->
+          <p class="about-note" aria-hidden="true">
+            Learning, building, and growing.
+          </p>
+
+        </div>
       </div>
     </section>
 
+    <!-- Skills -->
     <section class="skills section" id="skills">
       <div class="section-header">
-        <p class="section-label">Skills & Certifications</p>
-        <h2>Skills shaped by front-end practice, security awareness, and communication.</h2>
+        <p class="section-label">Skills｜技能</p>
+        <h2>網頁開發、工具部署與專案技術整理。</h2>
       </div>
 
-      <div class="skill-grid">
-        <article class="skill-card">
-          <h3>Front-End</h3>
-          <p>HTML, CSS, JavaScript, DOM, RWD, Git, GitHub</p>
+      <!-- 技能總覽 -->
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">Frontend Development</p>
+            <h3>前端開發</h3>
+            <p>HTML5 · CSS3 · JavaScript · TypeScript · React · Vite · RWD</p>
+          </div>
         </article>
 
-        <article class="skill-card">
-          <h3>Security Basics</h3>
-          <p>XSS, input validation, innerHTML risk, LocalStorage risk, Cookie and Token concepts</p>
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">Backend & Database</p>
+            <h3>後端與資料庫</h3>
+            <p>Node.js · Express.js · RESTful API · SQL · MySQL · Prisma ORM</p>
+          </div>
         </article>
 
-        <article class="skill-card">
-          <h3>Language & Teaching</h3>
-          <p>JLPT N1, TOEIC 635, Japanese teaching experience, bilingual communication</p>
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">Tools & Deployment</p>
+            <h3>開發工具與部署</h3>
+            <p>Git · GitHub · Postman · Chrome DevTools · Figma · Cloudflare Pages</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">Web Development</p>
+            <h3>網站開發</h3>
+            <p>API 串接 · 登入驗證 · 權限控管 · 網頁安全基礎</p>
+          </div>
         </article>
       </div>
 
-      <a href="#" class="text-link">View more skills</a>
+      <!-- 專案技術對照 -->
+      <div class="section-header section-header-sub">
+        <p class="section-label">Project Tech Stack｜專案技術對照</p>
+        <h2>各作品已使用與規劃加入的技術。</h2>
+      </div>
+
+      <p class="section-note">
+        以下整理各作品已使用與規劃加入的技術，部分專案將依開發進度逐步補上後端、資料庫與 API 串接功能。
+      </p>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">01</p>
+            <h3>Notebook Todo</h3>
+
+            <p><strong>程式語言：</strong>HTML5、CSS3、JavaScript、SQL</p>
+            <p><strong>框架／函式庫：</strong>Node.js、Express.js、Prisma ORM</p>
+            <p><strong>工具／平台：</strong>Git、GitHub、Postman、Chrome DevTools、MySQL、Cloudflare Pages</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">02</p>
+            <h3>個人作品集網站</h3>
+
+            <p><strong>程式語言：</strong>HTML5、CSS3、JavaScript</p>
+            <p><strong>框架／函式庫：</strong>原生 JavaScript</p>
+            <p><strong>工具／平台：</strong>Figma、Git、GitHub、Chrome DevTools、Cloudflare Pages</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">03</p>
+            <h3>Smart Factory Dashboard</h3>
+
+            <p><strong>程式語言：</strong>HTML5、CSS3、TypeScript</p>
+            <p><strong>框架／函式庫：</strong>React、Vite</p>
+            <p><strong>工具／平台：</strong>Figma、Git、GitHub、Chrome DevTools、Postman</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">04</p>
+            <h3>日文教學會員網站</h3>
+
+            <p><strong>程式語言：</strong>HTML5、CSS3、TypeScript、SQL</p>
+            <p><strong>框架／函式庫：</strong>React、Vite、Node.js、Express.js、Prisma ORM</p>
+            <p><strong>工具／平台：</strong>Figma、Git、GitHub、Postman、Chrome DevTools、MySQL、Cloudflare Pages</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">05</p>
+            <h3>UFO e-card 電子名片</h3>
+
+            <p><strong>程式語言：</strong>HTML5、CSS3、JavaScript</p>
+            <p><strong>框架／函式庫：</strong>原生 JavaScript</p>
+            <p><strong>工具／平台：</strong>Git、GitHub、Chrome DevTools、Cloudflare Pages</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="approach section" id="approach">
-      <div class="section-header">
-        <p class="section-label">Approach</p>
-        <h2>Design process, front-end thinking, and security-aware execution.</h2>
-      </div>
-
-      <div class="approach-content">
-        <p>
-          I approach web projects through user-centered design, structured implementation,
-          and continuous iteration.
-        </p>
-
-        <a href="#" class="text-link">Learn more</a>
-      </div>
-    </section>
-
+    <!-- Projects -->
     <section class="projects section" id="projects">
       <div class="section-header">
-        <p class="section-label">Featured Projects</p>
-        <h2>Selected projects that show my learning process and front-end growth.</h2>
+        <p class="section-label">Projects｜作品</p>
+        <h2>網頁開發作品與跨領域專題。</h2>
       </div>
 
       <div class="project-grid">
@@ -113,10 +303,19 @@
           </div>
 
           <div class="project-content">
-            <h3>Notebook Todo</h3>
-            <p>A notebook-style task manager built with HTML, CSS, and JavaScript.</p>
-            <p class="project-status">V2 completed, V3 in progress</p>
-            <a href="#" class="text-link">View details</a>
+            <p class="project-type">前端互動作品</p>
+            <h3>01｜Notebook Todo</h3>
+            <p>
+              以筆記本風格設計的待辦事項網站，練習 JavaScript DOM 操作、事件處理、任務管理與資料保存，並透過簡約介面呈現清楚的使用流程。
+            </p>
+            <p class="project-tech">HTML · CSS · JavaScript · DOM · localStorage</p>
+            <p class="project-status">狀態：已完成 / 可部署</p>
+
+            <div class="project-links">
+              <a href="#" class="text-link">GitHub</a>
+              <a href="https://todo-list-4e0.pages.dev/" class="text-link" target="_blank"
+                rel="noopener noreferrer">Live Demo</a>
+            </div>
           </div>
         </article>
 
@@ -126,10 +325,19 @@
           </div>
 
           <div class="project-content">
-            <h3>Personal Portfolio</h3>
-            <p>A dark, minimal portfolio website designed with UCD principles and visual storytelling.</p>
-            <p class="project-status">In progress</p>
-            <a href="#" class="text-link">View details</a>
+            <p class="project-type">商業委託作品</p>
+            <h3>02｜UFO e-card</h3>
+            <p>
+              為卡牌店製作的互動式電子名片網站，整合品牌視覺、社群入口、互動效果與響應式版面，並完成上線部署與交付。
+            </p>
+            <p class="project-tech">HTML · CSS · JavaScript · RWD · Cloudflare Pages</p>
+            <p class="project-status">狀態：已完成 / 已交付｜案件金額：NT$5,000</p>
+
+            <div class="project-links">
+              <a href="#" class="text-link">GitHub</a>
+              <a href="https://ecard.ufoshops.com/" class="text-link" target="_blank" rel="noopener noreferrer">Live
+                Demo</a>
+            </div>
           </div>
         </article>
 
@@ -139,21 +347,122 @@
           </div>
 
           <div class="project-content">
-            <h3>Lucky Draw Website</h3>
-            <p>An Ichiban Kuji style web project focused on interaction, UI flow, and front-end logic.</p>
-            <p class="project-status">Planned</p>
-            <a href="#" class="text-link">View details</a>
+            <p class="project-type">Dashboard 介面專案</p>
+            <h3>03｜Smart Factory Dashboard</h3>
+            <p>
+              以智慧工廠管理後台為主題的 Dashboard 專案，規劃練習資料表、篩選搜尋、圖表呈現、狀態管理與 API 串接，強化資料型介面與企業內部系統的前端開發能力。
+            </p>
+            <p class="project-tech">React · TypeScript · Vite · API · Data Visualization</p>
+            <p class="project-status">狀態：規劃中 / 製作中</p>
+
+            <div class="project-links">
+              <a href="#" class="text-link">GitHub</a>
+              <a href="#" class="text-link">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <span>Project Image</span>
+          </div>
+
+          <div class="project-content">
+            <p class="project-type">個人品牌網站</p>
+            <h3>04｜日文教學網頁</h3>
+            <p>
+              結合日文教學經驗與網頁開發能力的個人品牌網站，規劃展示課程內容、學習資源與教學服務，後續可延伸為會員系統、登入註冊、學習紀錄與全端功能。
+            </p>
+            <p class="project-tech">HTML · CSS · JavaScript · React · API · Database</p>
+            <p class="project-status">狀態：規劃中</p>
+
+            <div class="project-links">
+              <a href="#" class="text-link">GitHub</a>
+              <a href="#" class="text-link">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <span>Project Image</span>
+          </div>
+
+          <div class="project-content">
+            <p class="project-type">AI 應用專題</p>
+            <h3>05｜手語教學網頁</h3>
+            <p>
+              以即時手語學習為主題的學校專題，結合姿態辨識、動作分析與互動式學習回饋，展示 AI 模型應用、影像處理與教學情境結合的實作經驗。
+            </p>
+            <p class="project-tech">Python · PyTorch · OpenCV · Flask · HRNet · MMPose · BiLSTM</p>
+            <p class="project-status">狀態：學校專題 / 階段性完成</p>
+
+            <div class="project-links">
+              <a href="#" class="text-link">View Details</a>
+            </div>
           </div>
         </article>
       </div>
-
-      <a href="#" class="btn btn-secondary">View all projects</a>
     </section>
 
+    <!-- Credentials -->
+    <section class="credentials section" id="credentials">
+      <div class="section-header">
+        <p class="section-label">Credentials｜證照與經歷</p>
+        <h2>語言、教學、翻譯與企劃經驗。</h2>
+      </div>
+
+      <div class="credential-grid">
+        <article class="credential-card">
+          <h3>證照</h3>
+          <ul>
+            <li>JLPT N1</li>
+            <li>TOEIC 635</li>
+            <li>電腦軟體應用丙級</li>
+            <li>商教英檢 2 級 / 3 級</li>
+            <li>商教商檢 3 級</li>
+          </ul>
+        </article>
+
+        <article class="credential-card">
+          <h3>英翻日網頁翻譯</h3>
+          <p>
+            參與英翻日網頁內容翻譯，練習將英文資訊轉換為自然、清楚且符合日文閱讀習慣的網頁文案，並注意語氣、用詞與資訊呈現的一致性。
+          </p>
+          <p class="credential-type">Localization / 翻譯</p>
+        </article>
+
+        <article class="credential-card">
+          <h3>外語吧日文文章</h3>
+          <p>
+            曾協助外語吧平台撰寫日文學習相關文章，將語言知識整理成適合學習者閱讀的內容，累積日文教學、文章撰寫與知識整理經驗。
+          </p>
+          <p class="credential-type">Content Writing / 日文教學文章</p>
+        </article>
+
+        <article class="credential-card">
+          <h3>學校活動總召</h3>
+          <p>
+            曾擔任學校活動總召，負責活動規劃、流程安排、跨組溝通與現場執行，累積專案管理、團隊協作與問題處理經驗。
+          </p>
+          <p class="credential-type">Project Management / 活動企劃</p>
+        </article>
+
+        <article class="credential-card">
+          <h3>日文教學經驗</h3>
+          <p>
+            具備線上日文教學與教材整理經驗，能將語言知識拆解為清楚、適合學習者理解的內容。
+          </p>
+          <p class="credential-type">Teaching / 日文教學</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
     <section class="contact section" id="contact">
       <div class="section-header">
-        <p class="section-label">Contact</p>
-        <h2>Let’s build something thoughtful.</h2>
+        <p class="section-label">Contact｜聯絡</p>
+        <h2>歡迎透過以下連結查看我的作品與聯絡資訊。</h2>
       </div>
 
       <div class="contact-grid">
@@ -170,6 +479,8 @@
     <p>© Belinda Kasumi. All rights reserved.</p>
     <a href="#hero">Back to Top</a>
   </footer>
+
   <script src="script.js"></script>
 </body>
+
 </html>
