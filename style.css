@@ -387,56 +387,27 @@ img {
 }
 
 .about-cloud-group--top-right {
-  top: clamp(32px, 2vw, 36px);
-  right: clamp(54px, 5.5vw, 96px);
-  width: clamp(760px, 68vw, 1120px);
-  height: clamp(240px, 25vw, 380px);
+  top: clamp(46px, 6vw, 92px);
+  right: clamp(-50px, -1.2vw, 18px);
+  width: clamp(320px, 34vw, 520px);
+  height: clamp(180px, 20vw, 300px);
   animation-name: about-cloud-drift-b;
   animation-duration: 20s;
   animation-delay: -4s;
 }
 
-.about-cloud-stack--top-right {
-  position: absolute;
-  inset: 0;
-  transform: scale(0.75);
-  transform-origin: top center;
-}
-
-.about-cloud--top-right-backdrop {
-  top: clamp(-8px, 0.4vw, 8px);
-  right: clamp(-54px, -2vw, -18px);
-  width: clamp(330px, 28vw, 430px);
+.about-cloud--top-right-main {
+  top: 0;
+  right: 0;
+  width: clamp(280px, 29vw, 470px);
   z-index: 1;
 }
 
-.about-cloud--top-right-main {
-  top: clamp(16px, 1.8vw, 28px);
-  right: clamp(90px, 12vw, 150px);
-  width: clamp(420px, 34vw, 520px);
-  z-index: 2;
-}
-
-.about-cloud--top-right-base {
-  top: clamp(102px, 7.8vw, 120px);
-  right: clamp(170px, 18vw, 230px);
-  width: clamp(370px, 31vw, 460px);
-  z-index: 3;
-}
-
 .about-cloud--top-right-secondary {
-  top: clamp(76px, 6.5vw, 98px);
-  right: clamp(365px, 40vw, 500px);
-  width: clamp(320px, 27vw, 390px);
-  z-index: 4;
-}
-
-.about-cloud--top-right-tertiary {
-  top: 52%;
-  right: auto;
-  left: 21%;
-  width: clamp(300px, 27vw, 390px);
-  z-index: 5;
+  top: clamp(96px, 11vw, 146px);
+  right: clamp(170px, 18vw, 280px);
+  width: clamp(170px, 18vw, 280px);
+  z-index: 2;
 }
 
 .about-cloud-group--middle-left {
@@ -517,11 +488,11 @@ img {
 @keyframes about-cloud-drift-b {
   0%,
   100% {
-    transform: translate3d(20px, 3px, 0);
+    transform: translate3d(32px, 6px, 0);
   }
 
   50% {
-    transform: translate3d(-20px, -5px, 0);
+    transform: translate3d(-28px, -10px, 0);
   }
 }
 
@@ -618,7 +589,8 @@ img {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   grid-template-rows: auto auto;
-  gap: 34px;
+  column-gap: 34px;
+  row-gap: 100px;
 
   min-height: 820px;
   padding: 36px 0 80px;
@@ -681,6 +653,29 @@ img {
   min-height: 390px;
 
   transform: rotate(-1.2deg);
+}
+
+.about-portrait {
+  position: absolute;
+  top: 335px;
+  right: clamp(30px, 4vw, 70px);
+  z-index: 4;
+
+  width: clamp(325px, 26.25vw, 438px);
+  max-width: 100%;
+
+  pointer-events: none;
+}
+
+.about-portrait-frame {
+  width: 100%;
+}
+
+.about-portrait-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 /* 上方紙膠帶 */
@@ -1074,11 +1069,11 @@ img {
 /* Responsive */
 @media (min-width: 901px) {
   .about-paper--profile {
-    transform: rotate(-1.2deg) translateX(104px);
+    transform: rotate(-1.2deg) translateX(88px);
   }
 
   .about-paper--profile:hover {
-    transform: rotate(-0.4deg) translateY(-5px) translateX(104px);
+    transform: rotate(-0.4deg) translateY(-5px) translateX(88px);
   }
 }
 
@@ -1094,7 +1089,8 @@ img {
   .about-collage {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: auto;
-    gap: 28px;
+    column-gap: 28px;
+    row-gap: 76px;
 
     min-height: auto;
   }
@@ -1102,6 +1098,13 @@ img {
   .about-paper--profile {
     grid-column: 1 / -1;
     grid-row: auto;
+  }
+
+  .about-portrait {
+    top: 330px;
+    right: clamp(5px, 2vw, 20px);
+    width: clamp(264px, 34vw, 336px);
+    max-width: 38%;
   }
 
   .about-paper--language,
@@ -1141,45 +1144,20 @@ img {
   }
 
   .about-cloud-group--top-right {
-    top: clamp(32px, 4vw, 40px);
-    right: clamp(30px, 6vw, 58px);
-    width: clamp(500px, 72vw, 680px);
-    height: clamp(190px, 24vw, 270px);
-  }
-
-  .about-cloud-stack--top-right {
-    transform: scale(0.86);
-  }
-
-  .about-cloud--top-right-backdrop {
-    top: 0;
-    right: clamp(-36px, -2vw, -14px);
-    width: clamp(230px, 30vw, 285px);
+    top: clamp(40px, 6vw, 74px);
+    right: clamp(-36px, -1vw, 16px);
+    width: clamp(240px, 28vw, 360px);
+    height: clamp(150px, 18vw, 240px);
   }
 
   .about-cloud--top-right-main {
-    top: clamp(10px, 1.5vw, 16px);
-    right: clamp(60px, 11vw, 92px);
-    width: clamp(280px, 36vw, 340px);
-  }
-
-  .about-cloud--top-right-base {
-    top: clamp(72px, 9vw, 84px);
-    right: clamp(112px, 18vw, 142px);
-    width: clamp(250px, 32vw, 295px);
+    width: clamp(220px, 24vw, 320px);
   }
 
   .about-cloud--top-right-secondary {
-    top: clamp(50px, 7vw, 64px);
-    right: clamp(245px, 42vw, 320px);
-    width: clamp(220px, 29vw, 270px);
-  }
-
-  .about-cloud--top-right-tertiary {
-    top: 52%;
-    right: auto;
-    left: 21%;
-    width: clamp(220px, 28vw, 255px);
+    top: clamp(78px, 9vw, 112px);
+    right: clamp(132px, 15vw, 220px);
+    width: clamp(130px, 14vw, 210px);
   }
 
   .about-cloud-group--middle-left,
@@ -1308,49 +1286,17 @@ img {
   }
 
   .about-cloud-group--top-right {
-    top: clamp(28px, 7vw, 36px);
+    top: clamp(24px, 7vw, 44px);
     right: clamp(-20px, 1vw, 10px);
-    width: clamp(240px, 62vw, 310px);
-    height: clamp(105px, 27vw, 140px);
-  }
-
-  .about-cloud-stack--top-right {
-    transform: scale(0.9);
-  }
-
-  .about-cloud--top-right-backdrop {
-    top: 0;
-    right: -18px;
-    width: clamp(132px, 34vw, 166px);
+    width: clamp(150px, 30vw, 200px);
+    height: clamp(90px, 18vw, 120px);
   }
 
   .about-cloud--top-right-main {
-    top: 8px;
-    right: clamp(34px, 9vw, 44px);
-    width: clamp(160px, 42vw, 205px);
+    width: clamp(128px, 26vw, 172px);
   }
 
-  .about-cloud--top-right-base {
-    top: clamp(54px, 14vw, 68px);
-    right: clamp(54px, 14vw, 68px);
-    width: clamp(138px, 36vw, 174px);
-  }
-
-  .about-cloud--top-right-secondary {
-    display: block;
-    top: clamp(42px, 11vw, 54px);
-    right: clamp(112px, 29vw, 142px);
-    width: clamp(112px, 29vw, 140px);
-  }
-
-  .about-cloud--top-right-tertiary {
-    display: block;
-    top: 52%;
-    right: auto;
-    left: 20%;
-    width: clamp(128px, 33vw, 158px);
-  }
-
+  .about-cloud--top-right-secondary,
   .about-cloud-group--middle-left,
   .about-cloud-group--middle-right {
     display: none;
@@ -1386,6 +1332,19 @@ img {
     gap: 34px;
     min-height: auto;
     padding: 20px 0 40px;
+  }
+
+  .about-portrait {
+    position: relative;
+    top: auto;
+    right: auto;
+    z-index: 4;
+
+    width: clamp(150px, 48vw, 200px);
+    max-width: 100%;
+    margin: -20px auto 0;
+
+    flex: 0 0 auto;
   }
 
   .about-paper {
