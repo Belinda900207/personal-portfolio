@@ -194,40 +194,48 @@
 
       <div class="section-header">
         <p class="section-label">Skills｜技能</p>
-        <h2>網頁開發、工具部署與專案技術整理。</h2>
+        <h2>網頁開發、工具部署<br>與專案技術整理</h2>
       </div>
 
       <!-- 技能總覽 -->
       <div class="project-grid">
         <article class="project-card">
           <div class="project-content">
-            <p class="project-type">01｜Frontend Fundamentals</p>
-            <h3>前端基礎</h3>
-            <p>HTML5 · CSS3 · JavaScript ES6+ · Semantic HTML · Responsive Web Design</p>
+            <p class="project-type">01｜Frontend Core</p>
+            <h3>前端核心</h3>
+            <p>HTML5 · CSS3 · JavaScript ES6+ · Responsive Web Design</p>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-content">
-            <p class="project-type">02｜Layout &amp; Styling</p>
-            <h3>版面與樣式</h3>
-            <p>Flexbox · CSS Grid · CSS Variables · Media Queries · CSS Animation · CSS Transform · 3D Transform</p>
+            <p class="project-type">02｜CSS Layout &amp; Motion</p>
+            <h3>CSS 排版與動態</h3>
+            <p>Flexbox · CSS Grid · CSS Variables · Media Queries · CSS Transitions · CSS Animation · 3D Transform</p>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-content">
-            <p class="project-type">03｜JavaScript &amp; Web App</p>
-            <h3>網頁互動與應用</h3>
-            <p>DOM API · Event Handling · State Management · CRUD · localStorage · JSON · URL Parameters</p>
+            <p class="project-type">03｜JavaScript &amp; Web Apps</p>
+            <h3>JavaScript 與網頁應用</h3>
+            <p>DOM Manipulation · Event Handling · State Management · CRUD · localStorage · JSON</p>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-content">
-            <p class="project-type">04｜Tools &amp; Web Quality</p>
-            <h3>開發工具與網頁品質</h3>
-            <p>Git · GitHub · VS Code · Accessibility · ARIA · Keyboard Support · External Link Security</p>
+            <p class="project-type">04｜Web Quality &amp; Workflow</p>
+            <h3>網頁品質與開發流程</h3>
+            <p>Semantic HTML · Basic ARIA · Keyboard Interaction · Focus States · Git · GitHub</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <p class="project-type">05｜Capstone Project Stack</p>
+            <h3>畢業專題技術</h3>
+            <p>Python · Flask · PyTorch · OpenCV · OpenMMLab · Bootstrap 5</p>
           </div>
         </article>
       </div>
@@ -243,7 +251,11 @@
           <img class="projects-cloud projects-cloud--upper-front" src="./images/clouds/cloud-06.webp" alt="" draggable="false">
         </div>
 
-        <img class="projects-cloud projects-cloud--middle-left" src="./images/clouds/cloud-04.webp" alt="" draggable="false">
+        <div class="projects-cloud-group projects-cloud-group--middle-left">
+          <img class="projects-cloud projects-cloud--middle-left-back" src="./images/clouds/cloud-01.webp" alt="" draggable="false">
+          <img class="projects-cloud projects-cloud--middle-left-middle" src="./images/clouds/cloud-03.webp" alt="" draggable="false">
+          <img class="projects-cloud projects-cloud--middle-left" src="./images/clouds/cloud-04.webp" alt="" draggable="false">
+        </div>
         <img class="projects-cloud projects-cloud--middle-right" src="./images/clouds/cloud-02.webp" alt="" draggable="false">
         <img class="projects-cloud projects-cloud--lower-left" src="./images/clouds/cloud-05.webp" alt="" draggable="false">
         <img class="projects-cloud projects-cloud--lower-center" src="./images/clouds/cloud-01.webp" alt="" draggable="false">
@@ -252,26 +264,25 @@
       <div class="projects-content section">
       <div class="section-header">
         <p class="section-label">Projects｜作品</p>
-        <h2>網頁開發作品與跨領域專題。</h2>
+        <h2>網頁開發作品與跨領域專題</h2>
       </div>
 
       <div class="project-grid">
         <article class="project-card">
           <div class="project-image">
-            <span>Project Image</span>
+            <img src="./images/PJ_IMAGE/todolist.png" alt="Notebook Todo 待辦事項網站畫面">
           </div>
 
           <div class="project-content">
             <p class="project-type">前端互動作品</p>
             <h3>01｜Notebook Todo</h3>
             <p>
-              以筆記本風格設計的待辦事項網站，練習 JavaScript DOM 操作、事件處理、任務管理與資料保存，並透過簡約介面呈現清楚的使用流程。
+              以筆記本概念設計的待辦事項網站，使用原生 JavaScript 實作任務 CRUD、日期管理、狀態切換與資料保存，並透過響應式介面提供清楚的操作流程。
             </p>
-            <p class="project-tech">HTML · CSS · JavaScript · DOM · localStorage</p>
-            <p class="project-status">狀態：已完成 / 可部署</p>
+            <p class="project-tech">HTML5 · CSS3 · JavaScript ES6+ · CRUD · localStorage · JSON · Cloudflare</p>
+            <p class="project-status">狀態：階段性完成／持續優化</p>
 
             <div class="project-links">
-              <a href="#" class="text-link">GitHub</a>
               <a href="https://todo-list-4e0.pages.dev/" class="text-link" target="_blank"
                 rel="noopener noreferrer">Live Demo</a>
             </div>
@@ -280,27 +291,26 @@
 
         <article class="project-card">
           <div class="project-image">
-            <span>Project Image</span>
+            <img src="./images/PJ_IMAGE/UFO.png" alt="UFO e-card 電子名片網站畫面">
           </div>
 
           <div class="project-content">
             <p class="project-type">商業委託作品</p>
             <h3>02｜UFO e-card</h3>
             <p>
-              為卡牌店製作的互動式電子名片網站，整合品牌視覺、社群入口、互動效果與響應式版面，並完成上線部署與交付。
+              為卡牌店製作的互動式電子名片網站，整合品牌視覺、社群入口與多語系內容，並透過網址參數、瀏覽器語言偵測及 3D Logo 動畫提升互動體驗，涵蓋 Logo 視覺、介面設計與前端開發。
             </p>
-            <p class="project-tech">HTML · CSS · JavaScript · RWD · Cloudflare Pages</p>
-            <p class="project-status">狀態：已完成 / 已交付｜案件金額：NT$5,000</p>
+            <p class="project-tech">HTML5 · CSS3 · JavaScript · URLSearchParams · Multilingual · CSS Animation · 3D Transform · Cloudflare</p>
+            <p class="project-status">狀態：已完成／已交付金額5000元</p>
 
             <div class="project-links">
-              <a href="#" class="text-link">GitHub</a>
               <a href="https://ecard.ufoshops.com/" class="text-link" target="_blank" rel="noopener noreferrer">Live
                 Demo</a>
             </div>
           </div>
         </article>
 
-        <!-- 暫時隱藏：Smart Factory Dashboard（保留供日後恢復）
+        <!-- 暫時隱藏：Smart Factory Dashboard（保留日後做到一定程度恢復）
         <article class="project-card">
           <div class="project-image">
             <span>Project Image</span>
@@ -316,7 +326,6 @@
             <p class="project-status">狀態：規劃中 / 製作中</p>
 
             <div class="project-links">
-              <a href="#" class="text-link">GitHub</a>
               <a href="#" class="text-link">Live Demo</a>
             </div>
           </div>
@@ -325,41 +334,42 @@
 
         <article class="project-card">
           <div class="project-image">
-            <span>Project Image</span>
+            <img src="./images/PJ_IMAGE/日語教學.png" alt="日文假名互動練習網站畫面">
           </div>
 
           <div class="project-content">
-            <p class="project-type">個人品牌網站</p>
+            <p class="project-type">互動式教學作品</p>
             <h3>03｜日文教學網頁</h3>
             <p>
-              結合日文教學經驗與網頁開發能力的個人品牌網站，規劃展示課程內容、學習資源與教學服務，後續可延伸為會員系統、登入註冊、學習紀錄與全端功能。
+              以五十音學習為核心的互動式教學網站，提供分類篩選、卡片與測驗模式、隨機排序及鍵盤操作，並透過動態渲染呈現不同的學習內容。
             </p>
-            <p class="project-tech">HTML · CSS · JavaScript · React · API · Database</p>
-            <p class="project-status">狀態：規劃中</p>
+            <p class="project-tech">HTML5 · CSS3 · JavaScript ES6+ · CSS Grid · DOM Manipulation · State Management · ARIA · Cloudflare</p>
+            <p class="project-status">狀態：階段性完成／持續優化</p>
 
             <div class="project-links">
-              <a href="#" class="text-link">GitHub</a>
-              <a href="#" class="text-link">Live Demo</a>
+              <a href="https://japanese-practice-website.pages.dev/" class="text-link" target="_blank"
+                rel="noopener noreferrer">Live Demo</a>
             </div>
           </div>
         </article>
 
         <article class="project-card">
           <div class="project-image">
-            <span>Project Image</span>
+            <img src="./images/PJ_IMAGE/手語.png" alt="智慧手語教學系統成果展示畫面">
           </div>
 
           <div class="project-content">
-            <p class="project-type">AI 應用學校畢業專題</p>
-            <h3>04｜手語教學網頁</h3>
+            <p class="project-type">AI 應用／畢業專題</p>
+            <h3>04｜智慧手語教學系統</h3>
             <p>
-              以即時手語學習為主題的學校專題，結合姿態辨識、動作分析與互動式學習回饋，展示 AI 模型應用、影像處理與教學情境結合的實作經驗。
+              以手語學習與辨識為核心的畢業專題，結合姿態辨識、動作序列分析與互動式學習回饋，將 AI 模型整合至 Flask 網頁系統，呈現手語教學內容與辨識結果。
             </p>
-            <p class="project-tech">Python · PyTorch · OpenCV · Flask · HRNet · MMPose · BiLSTM</p>
-            <p class="project-status">狀態：學校專題 / 階段性完成</p>
+            <p class="project-tech">Python · Flask · PyTorch · OpenCV · MMPose · HRNet · BiLSTM · Bootstrap 5</p>
+            <p class="project-status">狀態：階段性完成／畢業專題</p>
 
             <div class="project-links">
-              <a href="#" class="text-link">View Details</a>
+              <a href="https://canva.link/wxmwpasbj1rfd0r" class="text-link" target="_blank"
+                rel="noopener noreferrer">View Presentation</a>
             </div>
           </div>
         </article>
@@ -395,22 +405,26 @@
       </div>
 
       <div class="certification-grid">
-        <article class="certification-paper certification-paper--information">
-          <h3>資訊類證照</h3>
-          <ul class="certification-list">
-            <li>Google Data Analytics Professional Certificate</li>
-            <li>電腦軟體應用丙級技術士</li>
-          </ul>
-        </article>
+        <div class="certification-paper-wrap certification-paper-wrap--information">
+          <article class="certification-paper certification-paper--information">
+            <h3>資訊類證照</h3>
+            <ul class="certification-list">
+              <li>Google Data Analytics Professional Certificate</li>
+              <li>電腦軟體應用丙級技術士</li>
+            </ul>
+          </article>
+        </div>
 
-        <article class="certification-paper certification-paper--language">
-          <h3>語言類證照</h3>
-          <ul class="certification-list">
-            <li>日本語能力試驗 JLPT N1</li>
-            <li>TOEIC Listening &amp; Reading｜635 分</li>
-            <li>商教英檢二級</li>
-          </ul>
-        </article>
+        <div class="certification-paper-wrap certification-paper-wrap--language">
+          <article class="certification-paper certification-paper--language">
+            <h3>語言類證照</h3>
+            <ul class="certification-list">
+              <li>日本語能力試驗 JLPT N1</li>
+              <li>TOEIC Listening &amp; Reading｜635 分</li>
+              <li>商教英檢二級</li>
+            </ul>
+          </article>
+        </div>
       </div>
 
       <p class="certifications-note">
@@ -421,8 +435,6 @@
     <!-- Contact -->
     <section class="contact section" id="contact">
       <div class="contact-cloud-layer" aria-hidden="true">
-        <img class="contact-cloud contact-cloud--upper-left" src="./images/clouds/cloud-05.webp" alt="" draggable="false">
-
         <div class="contact-cloud-group contact-cloud-group--upper-right">
           <img class="contact-cloud contact-cloud--upper-back" src="./images/clouds/cloud-01.webp" alt="" draggable="false">
           <img class="contact-cloud contact-cloud--upper-middle" src="./images/clouds/cloud-03.webp" alt="" draggable="false">
@@ -435,12 +447,11 @@
 
       <div class="section-header">
         <p class="section-label">Contact｜聯絡</p>
-        <h2>歡迎透過以下連結查看我的作品與聯絡資訊。</h2>
+        <h2>歡迎查看聯絡資訊</h2>
       </div>
 
       <div class="contact-grid">
         <a href="mailto:your-email@example.com" class="contact-card">Email</a>
-        <a href="#" class="contact-card">GitHub</a>
         <a href="#" class="contact-card">LinkedIn</a>
         <a href="#" class="contact-card">Cake</a>
         <a href="#" class="contact-card">104</a>
